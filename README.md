@@ -6,7 +6,7 @@ The rotating base positions the arm around a vertical axis. A servo drives the m
 
 | Side view · arm geometry | Top view · gripper and base |
 |:---:|:---:|
-| ![Arm and gripper in profile](https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/2e362befa82a5cb79a25f4180776ec534c4cca28/side.png) | ![Gripper fingers and arm aligned above the circular base](https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/2e362befa82a5cb79a25f4180776ec534c4cca28/linkage.png) |
+| <img src="https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/2e362befa82a5cb79a25f4180776ec534c4cca28/side.png" width="600" alt="Arm and gripper in profile"> | <img src="https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/2e362befa82a5cb79a25f4180776ec534c4cca28/linkage.png" width="600" alt="Gripper fingers and arm aligned above the circular base"> |
 
 *Screenshots from SOLIDWORKS 2024. The side view shows the linkage from the shoulder to the elbow. The top view shows the gripper opening and its alignment with the base.*
 
