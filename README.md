@@ -2,17 +2,17 @@
 
 The rotating base positions the arm around a vertical axis. A servo drives the main link, while two slender rods connect the shoulder mechanism to the elbow. At the wrist, meshing gears close the gripper fingers together.
 
-![Dolphin arm from the base to the two-finger gripper](assembly.png)
+![SOLIDWORKS 2024 showing the Dolphin arm from the rotating base to the gripper](assembly.png)
 
-| Side view · arm geometry | Rear view · parallel rods |
+| Side view · arm geometry | Top view · gripper and base |
 |:---:|:---:|
-| ![Arm and gripper in profile](side.png) | ![The two rods flank the main arm](linkage.png) |
+| ![Arm and gripper in profile](side.png) | ![Gripper fingers and arm aligned above the circular base](linkage.png) |
 
-*Views rendered from the saved assembly. Orange highlights the paired rods and teal marks the rotating support.*
+*Screenshots from SOLIDWORKS 2024. The side view shows the linkage from the shoulder to the elbow. The top view shows the gripper opening and its alignment with the base.*
 
 [**Download the SOLIDWORKS assembly**](https://github.com/zcLin-03/dolphin-arm-belt-fixture/releases/download/cad-v1.0/dolphin-arm-solidworks.zip) · [Release notes](https://github.com/zcLin-03/dolphin-arm-belt-fixture/releases/tag/cad-v1.0) · 7 assemblies and 50 parts
 
-Extract the whole archive and open `DolphinArm/海豚机械臂装配体.SLDASM`. Keep the files together. eDrawings 2024 displayed the saved geometry and flagged potentially newer references. A full SOLIDWORKS rebuild and mate check are still pending.
+Extract the whole archive and open `DolphinArm/海豚机械臂装配体.SLDASM`. Keep the files together. SOLIDWORKS 2024 prompted for a rebuild when opening this assembly. eDrawings flagged potentially newer references. Check the mates before making changes.
 
 ## BT-01 adjustable belt fixture
 
