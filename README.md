@@ -2,11 +2,11 @@
 
 The rotating base positions the arm around a vertical axis. A servo drives the main link, while two slender rods connect the shoulder mechanism to the elbow. At the wrist, meshing gears close the gripper fingers together.
 
-![SOLIDWORKS 2024 showing the Dolphin arm from the rotating base to the gripper](assembly.png)
+![SOLIDWORKS 2024 showing the Dolphin arm from the rotating base to the gripper](https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/2e362befa82a5cb79a25f4180776ec534c4cca28/assembly.png)
 
 | Side view · arm geometry | Top view · gripper and base |
 |:---:|:---:|
-| ![Arm and gripper in profile](side.png) | ![Gripper fingers and arm aligned above the circular base](linkage.png) |
+| ![Arm and gripper in profile](https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/2e362befa82a5cb79a25f4180776ec534c4cca28/side.png) | ![Gripper fingers and arm aligned above the circular base](https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/2e362befa82a5cb79a25f4180776ec534c4cca28/linkage.png) |
 
 *Screenshots from SOLIDWORKS 2024. The side view shows the linkage from the shoulder to the elbow. The top view shows the gripper opening and its alignment with the base.*
 
